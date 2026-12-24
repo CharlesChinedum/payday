@@ -2278,9 +2278,9 @@ dependencies = [
 
 [[package]]
 name = "near-workspaces"
-version = "0.24.0"
+version = "0.24.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12bcbc26de21739f9d0f0d8aea3c1214eab267ad5161bdba77640a05010100ed"
+checksum = "dd1c439b71438470e7130a5ba1d4276fd24789a3700484f739c9d10763180060"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
